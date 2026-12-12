@@ -1,18 +1,14 @@
 <div align="center">
  
-# ⚡ EcoGrid · Expo Lab
+<img src="docs/assets/banner.jpg" alt="EcoGrid: energia solar que se explica sozinha. Maquete digital 3D com casa, painéis solares, bateria e rede de 127 V" width="100%">
  
-**Energia solar que se explica sozinha.**<br>
-Maquete digital 3D de um microgrid residencial e do aparelho de monitoramento EcoGrid.
  
-Projeto de extensão · Engenharias · Universidade São Judas Tadeu · 2026
- 
-<a href="#como-executar"><b>Como executar</b></a> ·
-<a href="#arquitetura"><b>Arquitetura</b></a> ·
-<a href="#simulacao"><b>Simulação</b></a> ·
-<a href="docs/EcoGrid_Apresentacao_Tecnica.pdf"><b>Apresentação (PDF)</b></a>
- 
-`Three.js r170` · `WebGL` · `JavaScript ES2020` · `HTML único` · `funciona offline` · `prova de conceito`
+![Three.js](https://img.shields.io/badge/Three.js-r170-111?logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-3D%20real-990000?logo=webgl&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2020-F7DF1E?logo=javascript&logoColor=black)
+![Arquivo único](https://img.shields.io/badge/HTML-arquivo%20%C3%BAnico-E34F26?logo=html5&logoColor=white)
+![Offline](https://img.shields.io/badge/funciona-offline-3ddc97)
+![Status](https://img.shields.io/badge/status-prova%20de%20conceito-f2b84b)
  
 </div>
  

@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="docs/assets/banner.jpg" alt="EcoGrid: energia solar que se explica sozinha. Maquete digital 3D com casa, painéis solares, bateria e rede de 127 V" width="100%">
+<img src="https://github.com/user-attachments/assets/fb64baab-5613-43ee-8a00-70a3dc1deb40" alt="EcoGrid: energia solar que se explica sozinha. Maquete digital 3D com casa, painéis solares, bateria e rede de 127 V" width="100%">
  
  
 ![Three.js](https://img.shields.io/badge/Three.js-r170-111?logo=threedotjs&logoColor=white)

@@ -282,10 +282,6 @@ Esta versão junta e reestrutura dois protótipos anteriores, a maquete 2.5D e o
     └── EcoGrid_Apresentacao_Tecnica.pdf
 ```
  
-## 📑 Apresentação técnica
- 
-A apresentação técnica, com 13 slides, está em [`EcoGrid · Apresentação técnica.pdf`](EcoGrid · Apresentação técnica.pdf).
- 
 ## 👥 Equipe
  
 Projeto de extensão do curso de Engenharias da **Universidade São Judas Tadeu** (2026), com o **Senac Osasco** como cenário de aplicação extensionista de referência.

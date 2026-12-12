@@ -284,7 +284,7 @@ Esta versão junta e reestrutura dois protótipos anteriores, a maquete 2.5D e o
  
 ## 📑 Apresentação técnica
  
-A apresentação técnica, com 13 slides, está em [`docs/EcoGrid_Apresentacao_Tecnica.pdf`](docs/EcoGrid_Apresentacao_Tecnica.pdf).
+A apresentação técnica, com 13 slides, está em [`EcoGrid · Apresentação técnica.pdf`](EcoGrid · Apresentação técnica.pdf).
  
 ## 👥 Equipe
  
